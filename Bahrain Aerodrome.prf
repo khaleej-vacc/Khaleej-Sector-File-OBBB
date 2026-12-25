@@ -49,7 +49,7 @@ Sounds	Sound4	\OBBB\Sounds\private_message.wav
 Sounds	Sound5	\OBBB\Sounds\atc_message.wav
 Sounds	Sound6	\OBBB\Sounds\broadcast_message.wav
 Sounds	Sound7	\OBBB\Sounds\landline_request.wav
-Sounds	Sound8	\OBBB\Sounds\supervisorcall.wav
+Sounds	Sound8	\OBBB\Sounds\supervisor_message.wav
 Sounds	Sound9	\OBBB\Sounds\connected.wav
 Sounds	Sound10	\OBBB\Sounds\disconnected.wav
 Sounds	Sound11	\OBBB\Sounds\ongoing_request.wav
